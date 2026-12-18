@@ -1,8 +1,8 @@
 {
  "produto": "PLACA-RELES-ESP32",
  "modelo": "TJC4827T143_011R",
- "versao": "7",
- "arquivo": "tela-7.tft",
- "tamanho": 955396,
- "sha256": "574ba6d42bd3383c4df1986609db49ee1e5cac76658ff400ff8da10134b7cbdc"
+ "versao": "8",
+ "arquivo": "tela-8.tft",
+ "tamanho": 753884,
+ "sha256": "bf93e0f6760d0ccd47c29f8e3ccd830af9afce009647b20c7d2d1e1c9d197505"
 }
