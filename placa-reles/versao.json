@@ -1,7 +1,7 @@
 {
  "produto": "PLACA-RELES-ESP32",
- "versao": "1.0.7",
- "arquivo": "placa-reles-1.0.7.bin",
+ "versao": "1.0.8",
+ "arquivo": "placa-reles-1.0.8.bin",
  "tamanho": 1201120,
- "sha256": "1641ee606acb836e13fff742bd9f272bc69aaa7c1f0ce1d3215775823cb995ab"
+ "sha256": "39d5e674e92c82704c40d11411267a84161a929bc89e4f1781739bfe326c69b4"
 }
